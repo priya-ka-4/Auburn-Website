@@ -1,0 +1,874 @@
+/* /* ===========================
+   GENERAL LAYOUT
+   =========================== */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: url('styles/aum_background.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  color: #000;
+  padding: 0;
+}
+
+
+/* Home page */
+body.home-page {
+  background: url("styles/aum3.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Program Description */
+body.desc-page {
+  background: url("styles/aum3.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* TA Application */
+body.ta-page {
+  background: url("styles/aum3.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* GPA Calculator */
+body.gpa-page {
+  background: url("styles/aum3.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+
+.page{
+  width: 1000px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+header, main, footer {
+  width: 1000px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding-bottom: 0;
+}
+main {
+  margin: 0 auto;
+   margin-left: auto;
+  margin-right: auto;
+  background-color: rgba(230, 230, 230, 0.95);
+  /* background-color: #ddd; */
+  padding: 10px;
+  padding-top: 15px;
+  border: 1px solid #999;
+    /* border-bottom: 1px solid #999; */
+  margin-bottom: 0;
+  margin-top: 0;
+  padding-bottom: 20px; /* keeps some internal breathing space */
+  border-bottom: none;  /* ensures clean contact edge */
+  
+}
+
+h1, h2, h3 {
+  margin:0;
+  padding:10px;
+}
+
+/* ===========================
+   HEADER
+   =========================== */
+header {
+  border: 1px solid #999;
+  background-color: white;
+}
+
+.header-top {
+  background: linear-gradient(to bottom, #ff9933, #cc6600);
+  color: black;
+  padding: 15px 0 15px 120px;
+  position: relative;
+  margin-bottom: 0;
+  padding-bottom:0px;
+  padding-top: 28px;
+  overflow: visible;  
+
+  /* .header-top {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(to right, #ffffff 15%, #f27000 70%);
+  border-bottom: none;
+  height: 100px;
+  padding: 0;
+  margin: 0; */
+}
+
+
+
+.header-top h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.aum-logo {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  width: 85px;
+  height: auto;
+}
+/* ===========================
+   NAVIGATION BAR
+   =========================== */
+nav {
+  background-color: black;
+  margin-top: 0px;
+    border-top: none;
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+  justify-content:center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav li {
+  margin:0;
+}
+
+.nav  a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px 25px;
+  font-weight: bold;
+}
+
+.nav  a.active {
+  background-color: black;
+  color: orange;
+}
+
+.nav  a:hover {
+  background-color: gray;
+}
+
+/* ===========================
+   HOME & DESCRIPTION PAGE LAYOUT
+   =========================== */
+.columns {
+  display: flex;
+  gap: 10px;
+}
+
+.left-col, .right-col {
+  background-color: #f2f2f2;
+  padding: 15px;
+  flex: 1;
+  border: 1px solid #999;
+}
+
+h2 {
+  font-size: 18px;
+  background-color: #ccc;
+  padding: 5px 10px;
+  color: black;
+  margin-top: 15px;
+}
+
+p {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+/* ===========================
+   TABLE (used in description)
+   =========================== */
+table.data {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+   background-color: white;
+}
+
+table.data th, table.data td {
+  border: 1px solid #999;
+  padding: 8px;
+  text-align: left;
+  background-color: #f8f8f8;
+}
+
+table.data th {
+  background-color: #ccc;
+}
+
+/* ===========================
+   TA APPLICATION PAGE
+   =========================== */
+/* =======================================
+   TA PAGE BACKGROUND & FORM CENTER LAYOUT
+   ======================================= */
+.ta-page {
+  background: url('styles/aum_background.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  
+}
+
+.ta-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh;
+}
+
+/* main .ta-form,
+main .gpa-box,
+main section {
+  margin-bottom: 0;
+  padding-bottom: 10px;
+} */
+
+.ta-form {
+  background-color: #f2f2f2;
+  border: 1px solid #999;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.25);
+  width: 900px;
+  padding: 25px 50px;
+}
+
+.ta-form h2 {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.ta-form h3 {
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  align-items: center;
+  margin-bottom: 10px;
+  column-gap: 10px;
+}
+
+.form-row label {
+  font-weight: bold;
+}
+
+.form-row input[type="text"],
+.form-row textarea {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #999;
+  border-radius: 4px;
+}
+
+.gender-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.gender-group label {
+  font-weight: normal;
+}
+
+textarea {
+  height: 70px;
+  resize: vertical;
+}
+
+.thankyou {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.controls {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.controls input[type="submit"],
+.controls input[type="reset"] {
+  background-color: #ccc;
+  border: 1px solid #777;
+  padding: 6px 16px;
+  margin: 0 6px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.controls input:hover {
+  background-color: gray;
+  color: white;
+}
+
+/* ===========================
+   GPA CALCULATOR PAGE
+   =========================== */
+.gpa-page main {
+  width: 1000px;
+  margin: 0 auto 20px auto;
+  background-color: #e6e6e6;
+  border: 1px solid #999;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.gpa-box {
+  background-color: #f2f2f2;
+  border: 1px solid #999;
+  padding: 25px 40px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+  /* width: 900px; */
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.gpa-box h2 {
+  background-color: #cccccc;
+  padding: 8px 10px;
+  margin: 0 0 20px 0;
+  font-size: 22px;
+}
+
+.gpa-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 60px;
+  row-gap: 15px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.field {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.field label {
+  font-weight: bold;
+  flex: 1;
+}
+
+.field input {
+  flex: 1;
+  border: 1px solid #999;
+  border-radius: 4px;
+  padding: 6px;
+  width: 160px;
+  background-color: #fff;
+}
+
+/* Buttons */
+.gpa-controls {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.gpa-controls button {
+  background-color: #ccc;
+  border: 1px solid #777;
+  padding: 6px 20px;
+  margin: 0 6px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.gpa-controls button:hover {
+  background-color: gray;
+  color: white;
+}
+
+/* Result text */
+#gpaResult {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+/* Formula note */
+.gpa-note {
+  text-align: center;
+  font-size: 13px;
+  background-color: #fff7c4;
+  border: 1px solid #e0cf87;
+  padding: 10px;
+  margin-top: 15px;
+}
+/* ===========================
+   FOOTER
+   =========================== */
+footer {
+    margin-top: 0;
+  background-color: rgb(247, 106, 30);
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border-top: 1px solid #999;
+  font-size: 14px;
+}
+
+.footer-right img {
+  width: 25px;
+  height: 25px;
+  margin-left: 8px;
+}
+
+/* ---------- HOME PAGE ---------- */
+.columns {
+  display: flex;
+  justify-content: space-between;
+  background-color: #e6e6e6;
+  border: 1px solid #999;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.left-col, .right-col {
+  width: 48%;
+}
+
+.left-col h2, .right-col h2 {
+  background-color: #cccccc;
+  padding: 5px 10px;
+  margin: 15px 0 5px 0;
+}
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+/* @media (max-width: 768px) {
+  .columns {
+    flex-direction: column;
+  }
+  .nav {
+    flex-direction: column;
+  }
+  .nav li a {
+    border-top: 1px solid #333;
+  }
+} */
+
+/* ===========================
+   GLOBAL SETTINGS
+   =========================== */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000;
+  background: url('styles/aum_background.jpeg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.page {
+  width: 1000px;
+  margin: 0 auto;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ===========================
+   HEADER
+   =========================== */
+/* ===========================
+   HEADER FIX — LOGO + TITLE
+   =========================== */
+header {
+  border: 1px solid #999;
+  background-color: white;
+  width: 1000px;
+  margin: 0 auto;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(to right, white 22%, #f27c00 100%);
+  height: 120px;
+  position: relative;
+  padding: 0;
+  overflow: visible;
+}
+
+/* Logo box area */
+.aum-logo {
+  background-color: white;
+  border: 1px solid #999;
+  padding: 0px;
+  width:130px;       /* Adjust width to fit your logo image */
+  height:110px;       /* Ensures a nice white box around it */
+  object-fit: contain; /* keeps logo’s proportions */
+  margin-left:0px;
+  flex-shrink: 0;     /* prevents logo from being squished */
+ box-sizing: border-box;
+}
+
+/* Title next to logo */
+.header-top h1 {
+  margin-left:175px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #000;
+  line-height: 1.2;
+  white-space: nowrap; /* prevents text from wrapping */
+}
+
+/* NAVIGATION BAR */
+nav {
+  background-color: #000;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -5px;
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav li {
+  margin: 0;
+}
+
+.nav a {
+  display: block;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 25px;
+}
+
+.nav a.active {
+  color: orange;
+  background-color: black;
+}
+
+.nav a:hover {
+  background-color: gray;
+}
+
+/* ===========================
+   MAIN CONTAINER
+   =========================== */
+main {
+  width: 1000px;
+  margin: 0 auto;
+  background-color: #e6e6e6;
+  border: 1px solid #999;
+  padding: 15px 25px 25px 25px;
+  flex-grow: 1;
+}
+
+h2 {
+  font-size: 18px;
+  background-color: #ccc;
+  padding: 6px 10px;
+  margin-top: 15px;
+}
+
+/* ===========================
+   HOME PAGE
+   =========================== */
+.columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.left-col, .right-col {
+  flex: 1;
+  background:transparent;
+  border: none;
+  padding:0;
+}
+
+/* Paragraph text */
+.left-col p,
+.right-col p {
+   font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f27c00;
+  width: 100%;
+  box-sizing: border-box;
+}
+.left-col h2:hover,
+.right-col h2:hover {
+  color: #f27c00;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.left-col p,
+.right-col p {
+  display: inline-block;
+  vertical-align: top;
+}
+
+.left-col h2, .right-col h2 {
+    background: none;
+  color: #111;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.right-col h2:hover {
+  color: #f27c00;
+  cursor: pointer;
+  transform: scale(1.03);
+  border-bottom-color: #222;
+}
+
+/* paragraphs stay simple */
+.left-col p, .right-col p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333;
+}
+
+
+/* ===========================
+   DESCRIPTION PAGE TABLE
+   =========================== */
+table.data {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background-color: white;
+}
+
+table.data th, table.data td {
+  border: 1px solid #999;
+  padding: 8px;
+  text-align: left;
+}
+
+table.data th {
+  background-color: #ccc;
+}
+
+/* ===========================
+   TA APPLICATION PAGE
+   =========================== */
+.ta-page {
+  background: url('styles/aum_background.jpeg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.ta-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.ta-form {
+  background-color: #f2f2f2;
+  border: 1px solid #999;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.25);
+  width: 900px;
+  padding: 25px 50px;
+}
+
+.ta-form h2 {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  align-items: center;
+  margin-bottom: 10px;
+  column-gap: 10px;
+}
+
+.form-row label {
+  font-weight: bold;
+}
+
+.gender-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+textarea {
+  height: 70px;
+  resize: vertical;
+}
+
+.thankyou {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.controls {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.controls input {
+  background-color: #ccc;
+  border: 1px solid #777;
+  padding: 6px 16px;
+  margin: 0 6px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.controls input:hover {
+  background-color: gray;
+  color: white;
+}
+
+/* ===========================
+   GPA CALCULATOR PAGE
+   =========================== */
+.gpa-main-box {
+  width: 1000px;
+  margin: 0 auto;
+  background: #e6e6e6;
+  border: 1px solid #999;
+  padding: 20px 40px;
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+
+.gpa-title {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.gpa-instructions {
+  text-align: center;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.gpa-columns {
+  display: grid;
+  grid-template-columns: 200px 120px 120px;
+  width: 450px;
+  margin: 0 auto 10px auto;
+  font-weight: bold;
+}
+
+.col-left {
+  grid-column: 2;
+}
+
+.col-right {
+  grid-column: 3;
+}
+
+/* Rows match screenshot */
+.gpa-rows {
+  width: 450px;
+  margin: 0 auto;
+}
+
+.gpa-row {
+  display: grid;
+  grid-template-columns: 150px 120px 120px;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.gpa-row label {
+  font-size: 14px;
+}
+
+.gpa-row input {
+  padding: 5px;
+  border: 1px solid #999;
+}
+
+#gpa {
+  background: #ddd;
+}
+
+/* Buttons */
+.gpa-controls {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.gpa-controls button {
+  padding: 6px 18px;
+  border: 1px solid #777;
+  background: #ccc;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.gpa-controls button:hover {
+  background: gray;
+  color: white;
+}
+
+/* Formula box */
+.gpa-note {
+  text-align: center;
+  background: #fff7c4;
+  border: 1px solid #d8cc7b;
+  padding: 10px;
+  margin-top: 15px;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===========================
+   FOOTER
+   =========================== */
+footer {
+  background-color: #f27c00;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1000px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  border-top: 1px solid #999;
+}
+
+.footer-right img {
+  width: 25px;
+  height: 25px;
+  margin-left: 8px;
+}
+
